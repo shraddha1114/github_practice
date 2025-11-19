@@ -8,12 +8,15 @@
   
   <name>myapp</name>
   <url>http://maven.apache.org</url>
+
 //after url paste this properties
-<properties>
-       
+
+   <properties>
         <maven.compiler.source>8</maven.compiler.source>
         <maven.compiler.target>8</maven.compiler.target>
     </properties>
+
+
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
@@ -44,9 +47,11 @@
 </project>
 
 //
+
+
+
   <build>
         <plugins>
-        
             <plugin>
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
@@ -65,4 +70,5 @@
         </plugins>
     </build>
 
+mvn archetype:generate -DgroupId=com.example -DartifactId=myapp -DinteractiveMode=false
 
